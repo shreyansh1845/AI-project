@@ -8,7 +8,7 @@ Features
 - Model training through Teachable Machine
 - Prediction preview using a webcam or uploaded image
 - Model export for use in other projects
-Project screenshot<img width="1847" height="918" alt="{9633827E-51D2-451C-8901-F34ED6DD60DB}" src="https://github.com/user-attachments/assets/b59272b6-2d3d-4793-98b4-318a1e3542f8" />
+Project screenshot![Uploading {405E03A2-7F2B-442C-8004-34BF77327933}.png…]()
 
 
 The screenshot shows the trained model and sample classes. The webcam preview displayed a permission error at the time of capture; image upload can be used as an alternative.
