@@ -1,4 +1,4 @@
-# AI-projectCat vs Dog Image Classifier
+Cat vs Dog Image Classifier
 A beginner-friendly image classification project built using Google Teachable Machine. The model is trained to distinguish between images of cats and dogs without writing code.
 Project overview
 The project uses two image classes, CAT and DOG, with 20 cat image samples and 19 dog image samples in the training setup shown below.
@@ -8,7 +8,7 @@ Features
 - Model training through Teachable Machine
 - Prediction preview using a webcam or uploaded image
 - Model export for use in other projects
-Project screenshot![Uploading {405E03A2-7F2B-442C-8004-34BF77327933}.png…]()
+Project screenshot<img width="1893" height="918" alt="{1E23E4F6-3D0B-4EC7-BF53-40744DCBC760}" src="https://github.com/user-attachments/assets/33c11111-51ae-4ab8-a451-8c18c7baeb74" />
 
 
 The screenshot shows the trained model and sample classes. The webcam preview displayed a permission error at the time of capture; image upload can be used as an alternative.
@@ -36,4 +36,4 @@ Limitations and future improvements
 - Add a separate test dataset to measure accuracy.
 - Integrate an exported model into a web application.
 Project status
-The training interface shows Model Trained. The screenshot does not establish test accuracy or confirm that a model has been exported.
+The training interface shows Model Trained. The screenshot does not establish test accuracy or confirm that a model has been exporte
