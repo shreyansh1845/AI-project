@@ -1,39 +1,21 @@
-Cat vs Dog Image Classifier
-A beginner-friendly image classification project built using Google Teachable Machine. The model is trained to distinguish between images of cats and dogs without writing code.
-Project overview
-The project uses two image classes, CAT and DOG, with 20 cat image samples and 19 dog image samples in the training setup shown below.
-Features
-- Two-class image classification
-- Image sample uploads for each class
-- Model training through Teachable Machine
-- Prediction preview using a webcam or uploaded image
-- Model export for use in other projects
-Project screenshot<img width="1893" height="918" alt="{1E23E4F6-3D0B-4EC7-BF53-40744DCBC760}" src="https://github.com/user-attachments/assets/33c11111-51ae-4ab8-a451-8c18c7baeb74" />
+# Cat vs Dog Classifier
 
+A browser interface for the exported Google Teachable Machine image model. Upload an image or use a webcam to view CAT and DOG prediction scores.
 
-The screenshot shows the trained model and sample classes. The webcam preview displayed a permission error at the time of capture; image upload can be used as an alternative.
-Tools used
-- Google Teachable Machine
-- Image classification and machine learning
-How to reproduce
-1. Open Teachable Machine.
-2. Select Get Started → Image Project.
-3. Create two classes named CAT and DOG.
-4. Upload labelled images to each corresponding class.
-5. Click Train Model.
-6. Test the model in the preview using an uploaded image or a permitted webcam.
-7. Use Export Model if you want to integrate the trained model into another application.
-Project workflow
-Collect images → Label classes → Train model → Test predictions → Export model
-Learning outcomes
-- Understanding supervised image classification
-- Preparing labelled image samples
-- Training and testing a machine learning model
-- Recognising the importance of diverse training data
-Limitations and future improvements
-- Increase the number and variety of training images.
-- Test on unseen images with different backgrounds and lighting.
-- Add a separate test dataset to measure accuracy.
-- Integrate an exported model into a web application.
-Project status
-The training interface shows Model Trained. The screenshot does not establish test accuracy or confirm that a model has been exporte
+## Run locally
+
+1. Install Python 3 if needed.
+2. Open a terminal in this folder.
+3. Run `python -m http.server 8000` (or `py -m http.server 8000` on Windows).
+4. Open http://localhost:8000 in your browser.
+5. Upload an image or start the webcam and allow camera permission.
+
+Internet access is required to load TensorFlow.js and Teachable Machine libraries from the CDN. Webcam access requires localhost or HTTPS. Keep model.json, metadata.json and weights.bin together with index.html. For GitHub Pages, publish these files in the same directory and serve over HTTPS.
+
+## Files
+- index.html: interface and prediction logic
+- model.json: model architecture and weight manifest
+- weights.bin: trained model weights
+- metadata.json: class labels and model metadata
+
+The model labels are CAT and DOG. Prediction scores are not an overall accuracy measurement.
